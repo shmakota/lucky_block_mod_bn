@@ -1,0 +1,13 @@
+[
+  {
+    "type": "MOD_INFO",
+    "id": "lucky_block_addon",
+    "name": "Lucky Block Addon",
+    "authors": [ "Kota" ],
+    "description": "Example lucky block addon.",
+    "category": "content",
+    "obsolete": false,
+    "lua_api_version": 2,
+    "dependencies": [ "bn", "lucky_block" ]
+  }
+]

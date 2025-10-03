@@ -1,0 +1,28 @@
+[
+  {
+    "type": "GENERIC",
+    "id": "lucky_block",
+    "price": "10 cent",
+    "price_postapoc": "10 cent",
+    "name": { "str": "lucky block" },
+    "symbol": "?",
+    "color": "yellow",
+    "looks_like": "RPG_die",
+    "description": "A lucky block. What will it do?",
+    "material": "plastic",
+    "volume": "250 ml",
+    "weight": "1 g",
+    "flags": [ "ALLOWS_REMOTE_USE" ],
+    "use_action": [ "LUCKY_BLOCK", "LUCKY_BLOCK_CHECK" ]
+  },
+  {
+    "type": "item_action",
+    "id": "LUCKY_BLOCK",
+    "name": { "str": "Open lucky block" }
+  },
+  {
+    "type": "item_action",
+    "id": "LUCKY_BLOCK_CHECK",
+    "name": { "str": "Check luck" }
+  }
+]
