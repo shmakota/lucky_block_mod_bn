@@ -4,16 +4,27 @@ Each lucky block can be inspected to check it's luck index before opening. This 
 A few of the implemented effects:
 <details>
 <summary>SPOILER: EFFECTS</summary>
+  
 Fruit Ninja
+  
 Man's Best Friend
+
 Chud Horde
+
 Nothing!
+
 Shoggoth Spawn
+
 Drug Stash
+
 Healing Light
+
 Evolved Mutant Spawn
+
 Man's Best Friend (Cat Version)
+
 Chickenbot Spawn
+
 Power Armor Gift
 
 and more coming soon.
