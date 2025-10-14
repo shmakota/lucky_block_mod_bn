@@ -17,6 +17,7 @@ mod.lucky_block_registry["spawn_dog_friend"] = {
         local coords = who:get_pos_ms()
         local dog_mtype = MtypeId.new("mon_dog_bcollie")
         local doggy = gapi.place_monster_around(dog_mtype, coords, 5)
+        gapi.get_map():create_item_at(pos, ItypeId.new("dog_whistle"), 1)
         gapi.get_map():create_item_at(pos, ItypeId.new("dogfood"), 1 )
     end
 }
@@ -50,6 +51,17 @@ mod.lucky_block_registry["spawn_evolved_mutant"] = {
         gapi.add_msg(MsgType.bad, "and an evolved mutant pops out!") -- 0 = info
         local coords = who:get_pos_ms()
         local mutant_mtype = MtypeId.new("mon_mutant_evolved")
+        local mutant = gapi.place_monster_around(mutant_mtype, coords, 20)
+    end
+}
+
+mod.lucky_block_registry["spawn_fungal_juggernaut"] = {
+    weight = 2,
+    luck_bias = -20,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.bad, "and a fungal juggernaut pops out!") -- 0 = info
+        local coords = who:get_pos_ms()
+        local mutant_mtype = MtypeId.new("mon_skeleton_hulk_fungus")
         local mutant = gapi.place_monster_around(mutant_mtype, coords, 20)
     end
 }
@@ -192,12 +204,76 @@ mod.lucky_block_registry["portal_spawn"] = {
     end
 }
 
-mod.lucky_block_registry["airhorn"] = {
+mod.lucky_block_registry["clown"] = {
     weight = 10,
     luck_bias = 0,
     action = function(who, item, pos)
-        gapi.add_msg(MsgType.info, "and an airhorn appears!")
+        gapi.add_msg(MsgType.info, "and a clown outfit appears!")
         gapi.get_map():create_item_at(pos, ItypeId.new("airhorn"), 1)
+        gapi.get_map():create_item_at(pos, ItypeId.new("clown_wig"), 1)
+        gapi.get_map():create_item_at(pos, ItypeId.new("clown_suit"), 1)
+        gapi.get_map():create_item_at(pos, ItypeId.new("clown_nose"), 1)
+        gapi.get_map():create_item_at(pos, ItypeId.new("clownshoes"), 1)
+        gapi.get_map():create_item_at(pos, ItypeId.new("balloon"), 1)
+    end
+}
+
+mod.lucky_block_registry["bondage"] = {
+    weight = 10,
+    luck_bias = 0,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.info, "and a BDSM set appears!")
+        gapi.get_map():create_item_at(pos, ItypeId.new("bondage_suit"), 1)
+        gapi.get_map():create_item_at(pos, ItypeId.new("bondage_mask"), 1)
+        gapi.get_map():create_item_at(pos, ItypeId.new("boots"), 1)
+        gapi.get_map():create_item_at(pos, ItypeId.new("leather_belt"), 1)
+        gapi.get_map():create_item_at(pos, ItypeId.new("matches"), 1)
+        gapi.get_map():create_item_at(pos, ItypeId.new("candle"), 1)
+    end
+}
+
+mod.lucky_block_registry["furry"] = {
+    weight = 10,
+    luck_bias = 0,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.info, "and a fursuiter set appears!")
+        gapi.get_map():create_item_at(pos, ItypeId.new("wolfsuit"), 1)
+        gapi.get_map():create_item_at(pos, ItypeId.new("thermal_cooling_suit"), 1)
+    end
+}
+
+mod.lucky_block_registry["money"] = {
+    weight = 10,
+    luck_bias = 0,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.good, "and it starts raining money bundles from above!")
+        local map = gapi.get_map()
+        local offset = Tripoint.new(gapi.rng(-4, 4), gapi.rng(-4, 4), 0)
+        gapi.get_map():create_item_at(pos + offset, ItypeId.new("money_bundle"), gapi.rng(1, 100))
+    end
+}
+
+mod.lucky_block_registry["gamba"] = {
+    weight = 10,
+    luck_bias = 0,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.good, "and an ATM and slot machine appear nearby!")
+        local map = gapi.get_map()
+        local offset = Tripoint.new(gapi.rng(-4, 4), gapi.rng(-4, 4), 0)
+        gapi.get_map():set_ter_at(pos + offset, TerIntId.new( TerId.new( "t_slot_machine" ) ) )
+        local offset2 = Tripoint.new(gapi.rng(-4, 4), gapi.rng(-4, 4), 0)
+        gapi.get_map():set_ter_at(pos + offset2, TerIntId.new( TerId.new( "t_atm" ) ) )
+    end
+}
+
+mod.lucky_block_registry["dancing_pole"] = {
+    weight = 10,
+    luck_bias = 0,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.bad, "and a dancing pole appears nearby!")
+        local map = gapi.get_map()
+        local offset = Tripoint.new(gapi.rng(-4, 4), gapi.rng(-4, 4), 0)
+        gapi.get_map():set_ter_at(pos + offset, TerIntId.new( TerId.new( "f_dancing_pole" ) ) )
     end
 }
 

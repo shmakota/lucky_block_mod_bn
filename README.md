@@ -27,6 +27,31 @@ Chickenbot Spawn
 
 Power Armor Gift
 
+Hotdog Rain
+
+Portal
+
+Bondage Suit
+
+Clown Suit
+
+Furry Suit
+
+Money Rain
+
+Slot Machine & ATM
+
+Dancing Pole
+
+Nether Attention
+
+Bee Swarm
+
+Body Pillow
+
+Fungal Juggernaut Spawn
+
+
 and more coming soon.
 </details>
 
