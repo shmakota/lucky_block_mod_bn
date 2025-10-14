@@ -51,6 +51,32 @@ Body Pillow
 
 Fungal Juggernaut Spawn
 
+Triffid Queen Spawn
+
+Horse Friend
+
+Haulerbot Friend
+
+Mininuke Hack Spawn
+
+Blinkie Rain
+
+Beartrap Rain
+
+Budget Insuls
+
+Zombie Horde
+
+Skeleton Horde
+
+Blind (1 Hour)
+
+Hallucination (1 Hour)
+
+Rock Vomit
+
+Anvil Rain
+
 
 and more coming soon.
 </details>

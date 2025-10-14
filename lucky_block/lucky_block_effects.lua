@@ -17,7 +17,7 @@ mod.lucky_block_registry["spawn_dog_friend"] = {
         local coords = who:get_pos_ms()
         local dog_mtype = MtypeId.new("mon_dog_bcollie")
         local doggy = gapi.place_monster_around(dog_mtype, coords, 5)
-        gapi.get_map():create_item_at(pos, ItypeId.new("dog_whistle"), 1)
+        gapi.get_map():create_item_at(pos, ItypeId.new("dog_whistle") )
         gapi.get_map():create_item_at(pos, ItypeId.new("dogfood"), 1 )
     end
 }
@@ -66,6 +66,17 @@ mod.lucky_block_registry["spawn_fungal_juggernaut"] = {
     end
 }
 
+mod.lucky_block_registry["spawn_triffid_queen"] = {
+    weight = 2,
+    luck_bias = -20,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.bad, "and a triffid queen pops out!") -- 0 = info
+        local coords = who:get_pos_ms()
+        local mutant_mtype = MtypeId.new("mon_triffid_queen")
+        local mutant = gapi.place_monster_around(mutant_mtype, coords, 20)
+    end
+}
+
 mod.lucky_block_registry["spawn_chud_horde"] = {
     weight = 10,
     luck_bias = -10,
@@ -75,6 +86,32 @@ mod.lucky_block_registry["spawn_chud_horde"] = {
         for i = 1, 5 do
             local chud_mtype = MtypeId.new("mon_chud")
             local chud = gapi.place_monster_around(chud_mtype, coords, 20)
+        end
+    end
+}
+
+mod.lucky_block_registry["spawn_zombie_horde"] = {
+    weight = 10,
+    luck_bias = -10,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.bad, "and a horde of zombies pops out!") -- 0 = info
+        local coords = who:get_pos_ms()
+        for i = 1, 5 do
+            local zombie_mtype = MtypeId.new("mon_zombie")
+            local zombie = gapi.place_monster_around(zombie_mtype, coords, 20)
+        end
+    end
+}
+
+mod.lucky_block_registry["spawn_skeleton_horde"] = {
+    weight = 10,
+    luck_bias = -10,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.bad, "and a horde of skeletons pops out!") -- 0 = info
+        local coords = who:get_pos_ms()
+        for i = 1, 5 do
+            local zombie_mtype = MtypeId.new("mon_skeleton")
+            local zombie = gapi.place_monster_around(zombie_mtype, coords, 20)
         end
     end
 }
@@ -92,7 +129,7 @@ mod.lucky_block_registry["body_pillow"] = {
     luck_bias = 10,
     action = function(who, item, pos)
         gapi.add_msg(MsgType.good, "and a body pillow appears!") -- 0 = info
-        gapi.get_avatar():add_item_with_id(ItypeId.new("bodypillow"), 1)
+        gapi.get_avatar():add_item_with_id(ItypeId.new("bodypillow") )
     end
 }
 
@@ -101,14 +138,14 @@ mod.lucky_block_registry["fruit_rain"] = {
     luck_bias = 10,
     action = function(who, item, pos)
         gapi.add_msg(MsgType.good, "and a katana appears in your hand while fruit rains down from above! You know what to do.")
-        you:add_item_with_id(ItypeId.new("katana"), 1)
+        you:add_item_with_id(ItypeId.new("katana") )
         local map = gapi.get_map()
         local fruits = { ItypeId.new("apple"), ItypeId.new("orange"), ItypeId.new("banana"), ItypeId.new("pineapple") }
         for i = 1, 6 do
             local fruit = fruits[math.random(#fruits)]
             pos.z = 10
             local offset = Tripoint.new(gapi.rng(-4, 4), gapi.rng(-4, 4), 0)
-            map:create_item_at(pos + offset, fruit, 1)
+            map:create_item_at(pos + offset, fruit )
         end
     end
 }
@@ -156,8 +193,8 @@ mod.lucky_block_registry["power_armor"] = {
         gapi.add_msg(MsgType.bad, "and a suit of power armor appears!")
         local armor_item = ItypeId.new("power_armor_light")
         local helm_item = ItypeId.new("power_armor_helmet_light")
-        gapi.get_map():create_item_at(pos, armor_item, 1)
-        gapi.get_map():create_item_at(pos, helm_item, 1)
+        gapi.get_map():create_item_at(pos, armor_item )
+        gapi.get_map():create_item_at(pos, helm_item)
     end
 }
 
@@ -209,12 +246,12 @@ mod.lucky_block_registry["clown"] = {
     luck_bias = 0,
     action = function(who, item, pos)
         gapi.add_msg(MsgType.info, "and a clown outfit appears!")
-        gapi.get_map():create_item_at(pos, ItypeId.new("airhorn"), 1)
-        gapi.get_map():create_item_at(pos, ItypeId.new("clown_wig"), 1)
-        gapi.get_map():create_item_at(pos, ItypeId.new("clown_suit"), 1)
-        gapi.get_map():create_item_at(pos, ItypeId.new("clown_nose"), 1)
-        gapi.get_map():create_item_at(pos, ItypeId.new("clownshoes"), 1)
-        gapi.get_map():create_item_at(pos, ItypeId.new("balloon"), 1)
+        gapi.get_map():create_item_at(pos, ItypeId.new("airhorn") )
+        gapi.get_map():create_item_at(pos, ItypeId.new("clown_wig") )
+        gapi.get_map():create_item_at(pos, ItypeId.new("clown_suit") )
+        gapi.get_map():create_item_at(pos, ItypeId.new("clown_nose") )
+        gapi.get_map():create_item_at(pos, ItypeId.new("clownshoes") )
+        gapi.get_map():create_item_at(pos, ItypeId.new("balloon") )
     end
 }
 
@@ -223,12 +260,12 @@ mod.lucky_block_registry["bondage"] = {
     luck_bias = 0,
     action = function(who, item, pos)
         gapi.add_msg(MsgType.info, "and a BDSM set appears!")
-        gapi.get_map():create_item_at(pos, ItypeId.new("bondage_suit"), 1)
-        gapi.get_map():create_item_at(pos, ItypeId.new("bondage_mask"), 1)
-        gapi.get_map():create_item_at(pos, ItypeId.new("boots"), 1)
-        gapi.get_map():create_item_at(pos, ItypeId.new("leather_belt"), 1)
-        gapi.get_map():create_item_at(pos, ItypeId.new("matches"), 1)
-        gapi.get_map():create_item_at(pos, ItypeId.new("candle"), 1)
+        gapi.get_map():create_item_at(pos, ItypeId.new("bondage_suit") )
+        gapi.get_map():create_item_at(pos, ItypeId.new("bondage_mask") )
+        gapi.get_map():create_item_at(pos, ItypeId.new("boots") )
+        gapi.get_map():create_item_at(pos, ItypeId.new("leather_belt") )
+        gapi.get_map():create_item_at(pos, ItypeId.new("matches") )
+        gapi.get_map():create_item_at(pos, ItypeId.new("candle") )
     end
 }
 
@@ -237,8 +274,8 @@ mod.lucky_block_registry["furry"] = {
     luck_bias = 0,
     action = function(who, item, pos)
         gapi.add_msg(MsgType.info, "and a fursuiter set appears!")
-        gapi.get_map():create_item_at(pos, ItypeId.new("wolfsuit"), 1)
-        gapi.get_map():create_item_at(pos, ItypeId.new("thermal_cooling_suit"), 1)
+        gapi.get_map():create_item_at(pos, ItypeId.new("wolfsuit") )
+        gapi.get_map():create_item_at(pos, ItypeId.new("thermal_cooling_suit") )
     end
 }
 
@@ -273,7 +310,38 @@ mod.lucky_block_registry["dancing_pole"] = {
         gapi.add_msg(MsgType.bad, "and a dancing pole appears nearby!")
         local map = gapi.get_map()
         local offset = Tripoint.new(gapi.rng(-4, 4), gapi.rng(-4, 4), 0)
-        gapi.get_map():set_ter_at(pos + offset, TerIntId.new( TerId.new( "f_dancing_pole" ) ) )
+        gapi.get_map():set_furn_at(pos + offset, FurnIntId.new( FurnId.new( "f_dancing_pole" ) ) )
+    end
+}
+
+mod.lucky_block_registry["anvil_drop"] = {
+    weight = 1,
+    luck_bias = -30,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.bad, "and an anvil falls from above!")
+        local map = gapi.get_map()
+        local offset = Tripoint.new(gapi.rng(-4, 4), gapi.rng(-4, 4), 0)
+        if offset == pos then
+            local skill = gapi.get_avatar():get_skill_level(SkillId.new("dodge"))
+            
+            -- Clamp skill to below 10, just to be safe
+            if skill > 10 then skill = 10 end
+
+            -- Convert skill into a chance percentage
+            local successChance = skill / 10  -- 0.0 to 1.0
+
+            -- Roll a random number from 0.0 to 1.0
+            local roll = math.random()
+
+            if roll <= successChance then
+                gapi.add_msg(MsgType.good, "You dodge the anvil!")
+            else
+                gapi.add_msg(MsgType.bad, "The anvil falls directly on top of you!")
+                gapi.get_avatar():set_all_parts_hp_cur(0)
+            end
+            
+        end
+        gapi.get_map():create_item_at(pos + offset, ItypeId.new("anvil") )
     end
 }
 
@@ -283,5 +351,114 @@ mod.lucky_block_registry["attention"] = {
     action = function(who, item, pos)
         gapi.add_msg(MsgType.bad, "and feel like you are being watched!")
         gapi.get_avatar():add_effect(EffectTypeId.new("attention"), TimeDuration.from_hours(1))
+    end
+}
+
+mod.lucky_block_registry["spawn_horse_friend"] = {
+    weight = 10,
+    luck_bias = 10,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.good, "and find a new steed!") -- 0 = info
+        local coords = who:get_pos_ms()
+        local horse_mtype = MtypeId.new("mon_horse")
+        local horse = gapi.place_monster_around(horse_mtype, coords, 5)
+        gapi.get_map():create_item_at(pos, ItypeId.new("horse_tack") )
+        gapi.get_map():create_item_at(pos, ItypeId.new("cattlefodder"), 1 )
+    end
+}
+
+mod.lucky_block_registry["spawn_haulerbot_friend"] = {
+    weight = 10,
+    luck_bias = 20,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.good, "and find a new robotic steed!") -- 0 = info
+        local coords = who:get_pos_ms()
+        local horse_mtype = MtypeId.new("mon_haulerbot")
+        local horse = gapi.place_monster_around(horse_mtype, coords, 5)
+        gapi.get_map():create_item_at(pos, ItypeId.new("id_military") )
+    end
+}
+
+mod.lucky_block_registry["spawn_mininuke_hack"] = {
+    weight = 1,
+    luck_bias = -20,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.good, "and a mininuke hack pops out!") -- 0 = info
+        local coords = who:get_pos_ms()
+        local mininuke_mtype = MtypeId.new("mon_mininuke_hack")
+        local hack = gapi.place_monster_around(mininuke_mtype, coords, 5)
+    end
+}
+
+mod.lucky_block_registry["blinkie_rain"] = {
+    weight = 10,
+    luck_bias = 10,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.good, "and blinkies rain from above!")
+        local map = gapi.get_map()
+        for i = 1, 32 do
+            local blinkie = ItypeId.new("blinkie")
+            local offset = Tripoint.new(gapi.rng(-1, 1), gapi.rng(-1, 1), 0)
+            map:create_item_at(pos + offset, blinkie, gapi.rng(5, 20) )
+        end
+    end
+}
+
+mod.lucky_block_registry["beartrap_rain"] = {
+    weight = 10,
+    luck_bias = -10,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.good, "and beartraps rain from above!")
+        local map = gapi.get_map()
+        for i = 1, 5 do
+            gapi.get_map():set_trap_at(pos+Tripoint.new(gapi.rng(-2, 2), gapi.rng(-2, 2), 0), TrapIntId.new(TrapId.new("tr_beartrap")))
+        end
+    end
+}
+
+mod.lucky_block_registry["budget_insuls"] = {
+    weight = 10,
+    luck_bias = 0,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.good, "and a pair of budget insuls appears! Go get em, tider!")
+        local map = gapi.get_map()
+        gapi.get_map():create_item_at(pos, ItypeId.new("gloves_rubber") )
+    end
+}
+
+mod.lucky_block_registry["blind"] = {
+    weight = 1,
+    luck_bias = -30,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.bad, "and you lose your sight for a little bit!")
+        gapi.get_avatar():add_effect(EffectTypeId.new("blind"), TimeDuration.from_hours(1))
+    end
+}
+
+mod.lucky_block_registry["hallu"] = {
+    weight = 1,
+    luck_bias = -20,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.info, "and nothing happens...") -- imply nothing happens, but use different punctuation
+        gapi.get_avatar():add_effect(EffectTypeId.new("hallu"), TimeDuration.from_hours(1))
+    end
+}
+
+mod.lucky_block_registry["vomit_rock"] = {
+    weight = 10,
+    luck_bias = -10,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.info, "and vomit up a rock!") -- imply nothing happens, but use different punctuation
+        gapi.get_avatar():vomit()
+        gapi.get_map():create_item_at(pos, ItypeId.new("rock"), 1 )
+    end
+}
+
+mod.lucky_block_registry["fire"] = {
+    weight = 10,
+    luck_bias = -20,
+    action = function(who, item, pos)
+        gapi.add_msg(MsgType.info, "and it lights on fire!") -- imply nothing happens, but use different punctuation
+        gapi.get_map():add_field_at(pos, FieldTypeIntId.new(FieldTypeId.new("fd_flame_burst") ), 3, TimeDuration.from_minutes( 30 ) )
     end
 }
