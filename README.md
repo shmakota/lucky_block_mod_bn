@@ -1,96 +1,102 @@
+# Lucky Block
+
 A lucky block mod for Cataclysm: Bright Nights using LUA (and an example addon mod). This is intended to be a copy of the minecraft lucky block mod, but with cataclysm flavor of course.
 Each lucky block can be inspected to check it's luck index before opening. This skews the result either in your favor or towards your death. You can always just open them without checking, though.
 
 <img width="1914" height="1080" alt="image" src="https://github.com/user-attachments/assets/cbf66d7f-7fc5-4b1d-aea2-fef676c9befa" />
 
+---
 
-A few of the implemented effects:
+## Effects
+
 <details>
-<summary>SPOILER: EFFECTS</summary>
+<summary>**SPOILER: EFFECTS**</summary>
   
-Fruit Ninja
+- Fruit Ninja
   
-Man's Best Friend
+- Man's Best Friend
 
-Chud Horde
+- Chud Horde
 
-Nothing!
+- Nothing!
 
-Shoggoth Spawn
+- Shoggoth Spawn
 
-Drug Stash
+- Drug Stash
 
-Healing Light
+- Healing Light
 
-Evolved Mutant Spawn
+- Evolved Mutant Spawn
 
-Man's Best Friend (Cat Version)
+- Man's Best Friend (Cat Version)
 
-Chickenbot Spawn
+- Chickenbot Spawn
 
-Power Armor Gift
+- Power Armor Gift
 
-Hotdog Rain
+- Hotdog Rain
 
-Portal
+- Portal
 
-Bondage Suit
+- Bondage Suit
 
-Clown Suit
+- Clown Suit
 
-Furry Suit
+- Furry Suit
 
-Money Rain
+- Money Rain
 
-Slot Machine & ATM
+- Slot Machine & ATM
 
-Dancing Pole
+- Dancing Pole
 
-Nether Attention
+- Nether Attention
 
-Bee Swarm
+- Bee Swarm
 
-Body Pillow
+- Body Pillow
 
-Fungal Juggernaut Spawn
+- Fungal Juggernaut Spawn
 
-Triffid Queen Spawn
+- Triffid Queen Spawn
 
-Horse Friend
+- Horse Friend
 
-Haulerbot Friend
+- Haulerbot Friend
 
-Mininuke Hack Spawn
+- Mininuke Hack Spawn
 
-Blinkie Rain
+- Blinkie Rain
 
-Beartrap Rain
+- Beartrap Rain
 
-Budget Insuls
+- Budget Insuls
 
-Zombie Horde
+- Zombie Horde
 
-Skeleton Horde
+- Skeleton Horde
 
-Blind (1 Hour)
+- Blind (1 Hour)
 
-Hallucination (1 Hour)
+- Hallucination (1 Hour)
 
-Rock Vomit
+- Rock Vomit
 
-Anvil Rain
+- Anvil Rain
 
-Fire Burst
+- Fire Burst
 
-Firefighter Gear
+- Firefighter Gear
 
-Table Rain
+- Table Rain
 
-Feral Maid Horde
+- Feral Maid Horde
 
-
-and more coming soon.
 </details>
+
+---
+
+## Addons
 
 To create additional effects:
 Start by making a copy of the "lucky_block_addon" folder, and rename it to whatever you'd like. This will serve as the base for your custom addon. 
