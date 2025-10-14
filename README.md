@@ -1,6 +1,9 @@
 A lucky block mod for Cataclysm: Bright Nights using LUA (and an example addon mod). This is intended to be a copy of the minecraft lucky block mod, but with cataclysm flavor of course.
 Each lucky block can be inspected to check it's luck index before opening. This skews the result either in your favor or towards your death. You can always just open them without checking, though.
 
+<img width="1914" height="1080" alt="image" src="https://github.com/user-attachments/assets/cbf66d7f-7fc5-4b1d-aea2-fef676c9befa" />
+
+
 A few of the implemented effects:
 <details>
 <summary>SPOILER: EFFECTS</summary>
