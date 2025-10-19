@@ -1,0 +1,43 @@
+[
+  {
+    "type": "item_group",
+    "id": "trash",
+    "ammo": 20,
+    "magazine": 50,
+    "items": [
+      [ "lucky_block", 2]
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "trash_dumpster",
+    "subtype": "collection",
+    "items": [
+      [ "lucky_block", 2 ]
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "child_items",
+    "items": [
+      [ "lucky_block", 5 ]
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "games",
+    "items": [
+      [ "lucky_block", 5 ]
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "toy_box",
+    "ammo": 75,
+    "magazine": 100,
+    "subtype": "distribution",
+    "items": [
+      [ "lucky_block", 5 ]
+    ]
+  }
+]

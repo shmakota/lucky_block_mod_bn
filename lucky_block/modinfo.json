@@ -4,7 +4,7 @@
     "id": "lucky_block",
     "name": "<color_yellow>Lucky Block</color>",
     "authors": [ "Kota" ],
-    "description": "Adds a lucky block that spawns random effects when used based on your luck. Time to get your gamba on.",
+    "description": "Adds a lucky block that spawns random effects when used based on your luck.  Time to get your gamba on.  Can be found on children, in the garbage, or in toy vending machines.",
     "category": "content",
     "obsolete": false,
     "lua_api_version": 2,
