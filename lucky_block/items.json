@@ -1,6 +1,6 @@
 [
   {
-    "type": "GENERIC",
+    "type": "TOOL",
     "id": "lucky_block",
     "price": "10 cent",
     "price_postapoc": "10 cent",
@@ -12,7 +12,10 @@
     "material": "plastic",
     "volume": "250 ml",
     "weight": "1 g",
-    "flags": [ "ALLOWS_REMOTE_USE" ],
+    "initial_charges": 0,
+    "charges_per_use": 0,
+    "turns_per_charge": 0,
+    "flags": [ "ALLOWS_REMOTE_USE", "DESTROY_ON_DECHARGE" ],
     "use_action": [ "LUCKY_BLOCK", "LUCKY_BLOCK_CHECK" ]
   },
   {
