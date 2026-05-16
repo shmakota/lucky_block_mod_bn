@@ -8,7 +8,10 @@ mod.lucky_block_registry = {}
 -- Stored in here for organization.
 local base_effects = require("lucky_block_effects")
 
-function mod.open_lucky_block_iuse(who, item, pos)
+function mod.open_lucky_block_iuse(params)
+    local who = params.user
+    local item = params.item
+    local pos = params.pos
     local registry = mod.lucky_block_registry
     if not registry then return end
 
